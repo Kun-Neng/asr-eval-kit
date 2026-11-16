@@ -1,0 +1,8 @@
+root = true
+
+# refs.tsv：檔名與正確文字之間必須是 Tab（eval-cer.mjs 與 make-test-audio.ps1 都以 Tab 分隔）
+[*.tsv]
+charset = utf-8
+indent_style = tab
+trim_trailing_whitespace = false
+insert_final_newline = true
